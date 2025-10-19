@@ -1,6 +1,4 @@
-# 3) Features
-
-## 🎯 Visão Geral das Features
+# 🎯 Visão Geral das Features
 
 O StreamVibe implementa três features principais, cada uma com responsabilidades específicas e bem definidas. Cada feature segue o padrão modular com componentes, hooks, services, tipos e utilitários próprios.
 

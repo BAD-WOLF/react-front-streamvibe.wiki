@@ -1,6 +1,4 @@
-# 1) Arquitetura
-
-## 🏗️ Visão Geral da Arquitetura
+# 🏗️ Visão Geral da Arquitetura
 
 O StreamVibe utiliza uma **arquitetura modular baseada em features** (Feature-Based Architecture), onde cada funcionalidade principal é isolada em seu próprio módulo independente. Esta abordagem promove:
 

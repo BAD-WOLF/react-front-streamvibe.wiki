@@ -1,6 +1,4 @@
-# 4) Shared Components
-
-## 🎯 Visão Geral
+# 🎯 Visão Geral
 
 O sistema de **Shared Components** do StreamVibe é uma biblioteca de componentes reutilizáveis, tipos e utilitários compartilhados entre todas as features. Este sistema promove consistência, reutilização de código e manutenibilidade.
 

@@ -1,6 +1,4 @@
-# 2) Estrutura de Projeto
-
-## 📁 Visão Geral da Estrutura
+# 📁 Visão Geral da Estrutura
 
 O projeto StreamVibe segue uma organização hierárquica clara e consistente, baseada em **Feature-Based Architecture** com separação de responsabilidades bem definida.
 
