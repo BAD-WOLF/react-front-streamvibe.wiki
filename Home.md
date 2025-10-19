@@ -16,12 +16,12 @@ O **StreamVibe** é uma aplicação React moderna de streaming de filmes e séri
 
 ## 📋 Índice da Wiki
 
-1. **[Arquitetura](1%29-Arquitetura.md)** - Padrões arquiteturais e organização do código
-2. **[Estrutura de Projeto](2%29-Estrutura-de-Projeto.md)** - Organização de pastas e convenções
-3. **[Features](3%29-Features.md)** - Funcionalidades implementadas e módulos
-4. **[Shared Components](4%29-Shared-Components.md)** - Componentes reutilizáveis e sistema de design
-5. **[Configuração](5%29-Configuração.md)** - Configurações de build, linting e ferramentas
-6. **[Guia de Desenvolvimento](6%29-Guia-de-Desenvolvimento.md)** - Como contribuir e desenvolver
+1. **[Arquitetura](1%29-Arquitetura)** - Padrões arquiteturais e organização do código
+2. **[Estrutura de Projeto](2%29-Estrutura-de-Projeto)** - Organização de pastas e convenções
+3. **[Features](3%29-Features)** - Funcionalidades implementadas e módulos
+4. **[Shared Components](4%29-Shared-Components)** - Componentes reutilizáveis e sistema de design
+5. **[Configuração](5%29-Configuração)** - Configurações de build, linting e ferramentas
+6. **[Guia de Desenvolvimento](6%29-Guia-de-Desenvolvimento)** - Como contribuir e desenvolver
 
 ## 🛠️ Stack Tecnológica
 
